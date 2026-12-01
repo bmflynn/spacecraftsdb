@@ -1,0 +1,53 @@
+{
+  "scid": 51,
+  "name": "fengyun-3d",
+  "aliases": [],
+  "vcids": [
+    {
+      "vcid": 2,
+      "description": "MERIS (partial)"
+    },
+    {
+      "vcid": 3,
+      "description": "MERIS (day)"
+    },
+    {
+      "vcid": 1,
+      "description": "MERIS (night)"
+    },
+    {
+      "vcid": 10,
+      "description": "Microwave"
+    },
+    {
+      "vcid": 11,
+      "description": "GNOS Sounder"
+    },
+    {
+      "vcid": 5,
+      "description": "WAAI"
+    },
+    {
+      "vcid": 6,
+      "description": "Hyperspectral Sounder"
+    },
+    {
+      "vcid": 9,
+      "description": "High light greenhouse"
+    }
+  ],
+  "framing": {
+    "length": 892,
+    "insertZoneLength": 0,
+    "pseudoNoise": {},
+    "reedSolomon": {
+      "interleave": 4,
+      "virtualFillLength": 0,
+      "numCorrectable": 16
+    },
+    "type": "ccsds_aos"
+  },
+  "noradCatalogID": 43010,
+  "timecodes": {},
+  "apids": []
+}

@@ -645,6 +645,13 @@
       "vcid": 6
     },
     {
+      "apid": 1318,
+      "sensor": "cris",
+      "description": "CrIS LW 4 earth scene",
+      "timecode": "cds",
+      "vcid": 6
+    },
+    {
       "apid": 1319,
       "sensor": "cris",
       "description": "CrIS LW 5 earth scene",
@@ -697,6 +704,13 @@
       "apid": 1326,
       "sensor": "cris",
       "description": "CrIS MW 3 earth scene",
+      "timecode": "cds",
+      "vcid": 6
+    },
+    {
+      "apid": 1327,
+      "sensor": "cris",
+      "description": "CrIS MW 4 earth scene",
       "timecode": "cds",
       "vcid": 6
     },
@@ -757,6 +771,13 @@
       "vcid": 6
     },
     {
+      "apid": 1336,
+      "sensor": "cris",
+      "description": "CrIS SW 4 earth scene",
+      "timecode": "cds",
+      "vcid": 6
+    },
+    {
       "apid": 1337,
       "sensor": "cris",
       "description": "CrIS SW 5 earth scene",
@@ -809,6 +830,13 @@
       "apid": 1344,
       "sensor": "cris",
       "description": "CrIS LW 3 deep space",
+      "timecode": "cds",
+      "vcid": 6
+    },
+    {
+      "apid": 1345,
+      "sensor": "cris",
+      "description": "CrIS LW 4 deep space",
       "timecode": "cds",
       "vcid": 6
     },
@@ -869,6 +897,13 @@
       "vcid": 6
     },
     {
+      "apid": 1354,
+      "sensor": "cris",
+      "description": "CrIS MW 4 deep space",
+      "timecode": "cds",
+      "vcid": 6
+    },
+    {
       "apid": 1355,
       "sensor": "cris",
       "description": "CrIS MW 5 deep space",
@@ -921,6 +956,13 @@
       "apid": 1362,
       "sensor": "cris",
       "description": "CrIS SW 3 deep space",
+      "timecode": "cds",
+      "vcid": 6
+    },
+    {
+      "apid": 1363,
+      "sensor": "cris",
+      "description": "CrIS SW 4 deep space",
       "timecode": "cds",
       "vcid": 6
     },
@@ -981,6 +1023,13 @@
       "vcid": 6
     },
     {
+      "apid": 1372,
+      "sensor": "cris",
+      "description": "CrIS LW 4 internal cal",
+      "timecode": "cds",
+      "vcid": 6
+    },
+    {
       "apid": 1373,
       "sensor": "cris",
       "description": "CrIS LW 5 internal cal",
@@ -1037,6 +1086,13 @@
       "vcid": 6
     },
     {
+      "apid": 1381,
+      "sensor": "cris",
+      "description": "CrIS MW 4 internal cal",
+      "timecode": "cds",
+      "vcid": 6
+    },
+    {
       "apid": 1382,
       "sensor": "cris",
       "description": "CrIS MW 5 internal cal",
@@ -1089,6 +1145,13 @@
       "apid": 1389,
       "sensor": "cris",
       "description": "CrIS SW 3 internal cal",
+      "timecode": "cds",
+      "vcid": 6
+    },
+    {
+      "apid": 1390,
+      "sensor": "cris",
+      "description": "CrIS SW 4 internal cal",
       "timecode": "cds",
       "vcid": 6
     },
@@ -1299,6 +1362,13 @@
       "apid": 805,
       "sensor": "viirs",
       "description": "VIIRS M06",
+      "timecode": "cds",
+      "vcid": 16
+    },
+    {
+      "apid": 806,
+      "sensor": "viirs",
+      "description": "VIIRS M07",
       "timecode": "cds",
       "vcid": 16
     },

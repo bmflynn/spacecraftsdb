@@ -146,7 +146,7 @@
           "type": "boolean"
         },
         "ocfPresent": {
-          "description": "If true the 4 byte operational controler field is present at the end of each frame",
+          "description": "If true the 4 byte operational control field is present at the end of each frame",
           "type": "boolean"
         },
         "fecPresent": {

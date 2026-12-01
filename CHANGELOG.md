@@ -17,10 +17,15 @@ the use of OCF, FEC, and FHEC frame fields.
 - Replace `trailerLength` with the more specific `ocfPresent`, `fhecPresent`, and 
   `fecPresent`.
 
+### Fixed
+
+- Add missing N21 channels
+
 ### Added
 - Separate out spacecraft schema so files can be used separately
 - Added provisional Metop-SG A1, A2, A3, B1, B2, B3 support
 - Allow per-vcid framing configuration
+- Add fengyun-3d/e/f/g
 
 ### Changed
 - Use pre-commit

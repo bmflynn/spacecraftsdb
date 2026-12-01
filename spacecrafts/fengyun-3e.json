@@ -1,0 +1,37 @@
+{
+  "scid": 56,
+  "name": "fengyun-3e",
+  "aliases": [],
+  "vcids": [
+    {
+      "vcid": 3,
+      "description": "MERSI LL"
+    },
+    {
+      "vcid": 6,
+      "description": "HIRAS"
+    },
+    {
+      "vcid": 54,
+      "description": "HIRAS (depresed)"
+    },
+    {
+      "vcid": 12,
+      "description": "Microwave"
+    }
+  ],
+  "framing": {
+    "length": 892,
+    "insertZoneLength": 0,
+    "pseudoNoise": {},
+    "reedSolomon": {
+      "interleave": 4,
+      "virtualFillLength": 0,
+      "numCorrectable": 16
+    },
+    "type": "ccsds_aos"
+  },
+  "noradCatalogID": 49008,
+  "timecodes": {},
+  "apids": []
+}

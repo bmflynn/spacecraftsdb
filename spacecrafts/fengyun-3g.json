@@ -1,0 +1,53 @@
+{
+  "scid": 64,
+  "name": "fengyun-3g",
+  "aliases": [],
+  "vcids": [
+    {
+      "vcid": 35,
+      "description": "MERI-IIIV"
+    },
+    {
+      "vcid": 32,
+      "description": "MERI-III(night)"
+    },
+    {
+      "vcid": 42,
+      "description": "MWRI-II"
+    },
+    {
+      "vcid": 27,
+      "description": "GNOS-II"
+    },
+    {
+      "vcid": 30,
+      "description": "GNOS"
+    },
+    {
+      "vcid": 38,
+      "description": "PMR"
+    },
+    {
+      "vcid": 47,
+      "description": "PMR"
+    },
+    {
+      "vcid": 2,
+      "description": "PMR"
+    }
+  ],
+  "framing": {
+    "length": 892,
+    "insertZoneLength": 0,
+    "pseudoNoise": {},
+    "reedSolomon": {
+      "interleave": 4,
+      "virtualFillLength": 0,
+      "numCorrectable": 16
+    },
+    "type": "ccsds_aos"
+  },
+  "noradCatalogID": 49008,
+  "timecodes": {},
+  "apids": []
+}
